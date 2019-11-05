@@ -13,4 +13,4 @@ TeacherHomePage
 U15
 develop
 
-It is an open space for all the team share all the steps during our development. 
+It is an open space for all the team members to share all the steps during our development. 
