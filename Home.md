@@ -4,13 +4,32 @@ Here we are having all the changes and the Pull requests needed to develop the a
 
 The master is the file that will get all the changes after each Merge process.
 
-All ready we have merged:
+We have merged or closed:
 
-U15
-U16
-LogingIssue
-TeacherHomePage
-U15
-develop
+hotfix/Validations by piyushsehli
+
+UnitTest by piyushsehli
+
+NewUserCredentials by piyushsehli
+
+NewUser by piyushsehli
+
+hotfix/firebaseLogin by piyushsehli
+
+Models by piyushsehli
+
+loginIssue by piyushsehli
+
+TeacherHomePage by Simerjit-developer
+
+U15 by lgomez5
+
+develop Updated by piyushsehli
+
+Still open:
+
+U16 by jeraldsiby05
+
 
 It is an open space for all the team members to share all the steps during our development. 
+
